@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Operating system files
+Thumbs.db
+.DS_Store
